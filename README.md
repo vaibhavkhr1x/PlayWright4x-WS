@@ -163,3 +163,10 @@ The examples above cover manual browser lifecycle management, typed
 `Browser`/`BrowserContext`/`Page` variables, isolated contexts for multiple
 users, the Test Runner's built-in `page` fixture, title assertions and logging,
 headed mode, and locating the installed browser binary.
+
+### Locators and VWO login validation
+
+The VWO login example in
+`tests/05_LOCATORS_COMMANDS/11_Project_VWO.spec.ts` demonstrates typed
+`Locator` variables, CSS locators, waiting for elements, filling form fields,
+clicking a submit button, and asserting an expected validation message.
