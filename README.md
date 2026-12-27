@@ -5,11 +5,10 @@ concepts learned so far.
 
 ## Setup
 
-Create a Node.js project, install Playwright Test, and install Chromium:
+Install the project dependencies and Chromium:
 
 ```powershell
-npm init -y
-npm install --save-dev @playwright/test
+npm ci
 npx playwright install chromium
 ```
 
@@ -24,21 +23,31 @@ npx playwright test
 Run a specific test in a visible browser:
 
 ```powershell
-npx playwright test 'tests/05_new_script.spec.ts' --headed
+npx playwright test tests/01_PLAYWRIGHT_BASICS/01_example.spec.ts --headed
 ```
 
-Save the test example below as `tests/05_new_script.spec.ts` first. The file
-selector uses forward slashes so Playwright matches it correctly. Test files
-should use the `.spec.ts` or `.test.ts` naming pattern to be discovered by the
-default test configuration. To list discovered tests:
+Test files should use the `.spec.ts` or `.test.ts` naming pattern to be
+discovered by the default test configuration. To list selected tests:
 
 ```powershell
 npx playwright test --list
 ```
 
-If Playwright reports `No tests found`, check that the terminal is in this
-project directory, that the file exists under `tests`, and that the filename
-matches the configured test pattern.
+The annotation lesson includes `test.only`, which intentionally filters the
+run to one test. Remove or change it before running the full suite or in CI.
+
+## Learning folders
+
+- `tests/01_PLAYWRIGHT_BASICS/` — basic tests, browser contexts, and script
+  examples.
+- `tests/02_TEST_ANNOTATIONS/` — test annotations and grouping, including
+  parallel and serial suites.
+- `tests/03_PLAYWRIGHT_CODEGEN/` — a test generated with Playwright Codegen.
+- `tests/04_BCP/` — browser, context, page, and desktop/mobile examples.
+- `tests/05_LOCATORS_COMMANDS/` — navigation and locator command examples.
+
+Only `.spec.ts` and `.test.ts` files are discovered by the test runner by
+default; plain `.ts` files are standalone learning examples.
 
 ## Concepts and examples
 
