@@ -170,3 +170,10 @@ The VWO login example in
 `tests/05_LOCATORS_COMMANDS/11_Project_VWO.spec.ts` demonstrates typed
 `Locator` variables, CSS locators, waiting for elements, filling form fields,
 clicking a submit button, and asserting an expected validation message.
+
+### XPath functions
+
+The Wingify free-trial example in
+`tests/05_LOCATORS_COMMANDS/Xpath_Functions.spec.ts` demonstrates XPath
+`contains()` and `starts-with()` functions for locating form fields. It also
+shows text-based XPath validation and checkbox interactions.
