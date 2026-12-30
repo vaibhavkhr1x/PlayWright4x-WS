@@ -3,6 +3,12 @@
 node_modules/
 /test-results/
 /playwright-report/
+/custom-report/
 /blob-report/
+/allure-report/
+/allure-results/
+/reports/
 /playwright/.cache/
 /playwright/.auth/
+.env
+.user-session.json
